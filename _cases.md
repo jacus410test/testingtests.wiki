@@ -13,8 +13,8 @@
 ***
 2|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**non-existent `receiver`**_|creator|“blocktrades”| “Receiver account doesn’t exist”
--||`receiver`|**“fake_receiver”**|
+-|_**non-existent `receiver`**_|creator|“blocktrades”| 
+-||`receiver`|**“fake_receiver”**|“Receiver account doesn’t exist”
 -||start_date|"2019-03-01T00:00:00"|
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
@@ -23,9 +23,9 @@
 ***
 3|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault `start_date` string**_|creator|“blocktrades”| “Start date error”
+-|_**fault `start_date` string**_|creator|“blocktrades”|
 -||receiver|“treasury”|
--||`start_date`|**"2019-13-01T00:00:93"**|
+-||`start_date`|**"2019-13-01T00:00:93"**| “Start date error”
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
@@ -33,9 +33,9 @@
 ***
 4|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault `start_date` string format**_|creator|“blocktrades”| “Start date error”
+-|_**fault `start_date` string format**_|creator|“blocktrades”| 
 -||receiver|“treasury”|
--||`start_date`|**"2019-1T00:00:93"**|
+-||`start_date`|**"2019-1T00:00:93"**|“Start date error”
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
@@ -43,40 +43,40 @@
 ***
 5|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault `end_date` string**_|creator|“blocktrades”| “End date error”
+-|_**fault `end_date` string**_|creator|“blocktrades”| 
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
--||`end_date`|**"2019-14-01T00:88:00"**|
+-||`end_date`|**"2019-14-01T00:88:00"**|“End date error”
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
 -||url|“http://url.html”|
 ***
 6|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault `end_date` string format**_|creator|“blocktrades”|“End date error”
+-|_**fault `end_date` string format**_|creator|“blocktrades”|
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
--||`end_date`|**"2019-1T00:88:00"**|
+-||`end_date`|**"2019-1T00:88:00"**|“End date error”
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
 -||url|“http://url.html”|
 ***
 7|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**`start_date` >= `end_date`**_|creator|“blocktrades”|“End date earlier than Start date”
+-|_**`start_date` >= `end_date`**_|creator|“blocktrades”|
 -||receiver|“treasury”|
 -||`start_date`|"2019-**03**-01T00:00:00"|
--||`end_date`|"2019-**02**-01T00:00:00"|
+-||`end_date`|"2019-**02**-01T00:00:00"|“End date earlier than Start date”
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
 -||url|“http://url.html”|
 ***
 8|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault `url`**_|creator|“blocktrades”| “URL error”
+-|_**fault `url`**_|creator|“blocktrades”|
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
--||`url`|**“fake_url”**|
+-||`url`|**“fake_url”**| “URL error”
