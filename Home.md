@@ -15,7 +15,7 @@ Data listing (SPS API Plugin):
 ## 2. Functionality tests for unexpected / inconsistent data.
 
  Data entry (SPS transactions):
-* [create_proposal](_cases) 
+* [create_proposal](create_proposal) 
 * update_proposal_votes 
 * remove_proposal
 
