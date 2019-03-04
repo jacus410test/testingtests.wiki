@@ -1,3 +1,3 @@
 Welcome to the testingtests wiki!
 
-* -[tabelki2](_cases)
+* -[test cases](_cases)
