@@ -3,8 +3,9 @@
 ## missing, unexpected, inconsistent data entries
 
 ### 1. Initial conditions:
-test creator e.g.   : “blocktrades” created/exists
-test receiver e.g. : “treasury” cretaed/exists
+
+* test creator e.g.   : “blocktrades” created/exists
+* test receiver e.g. : “treasury” cretaed/exists
 
 ### 2. Expected data structure and types:
  {
