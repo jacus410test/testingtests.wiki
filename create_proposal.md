@@ -1,6 +1,6 @@
 # create_proposal method test scenario
 
-## missing, unexpected, inconsistent data entries
+## (missing, unexpected, inconsistent data entries)
 
 ### 1. Initial conditions:
 
