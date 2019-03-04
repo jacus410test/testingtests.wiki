@@ -1,6 +1,9 @@
+# create_proposal  
+## test cases
+
 1|TEST CASE DESCR.      |	FIELD      | VALUE               |SUGGESTED METHOD RESPONSE
 -|----------------------|----------------- |--------------------|----
--|_**unexisting “creator”**_| creator      | **“fake_creator”**	| “Creator account doesn’t exist”
+-|_**non-existent `creator`**_| creator      | **“fake_creator”**	| “Creator account doesn’t exist”
 -|		        |receiver         | “treasury”          |	
 -|                      |start_date       |"2019-03-01T00:00:00"|	
 -|                      |end_date         |"2019-04-01T00:00:00"|	
@@ -10,7 +13,7 @@
 ***
 2|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**unexisting “receiver”**_|creator|“blocktrades”| “Receiver account doesn’t exist”
+-|_**non-existent `receiver`**_|creator|“blocktrades”| “Receiver account doesn’t exist”
 -||receiver|**“fake_receiver”**|
 -||start_date|"2019-03-01T00:00:00"|
 -||end_date|"2019-04-01T00:00:00"|
@@ -20,7 +23,7 @@
 ***
 3|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault start_date string**_|creator|“blocktrades”| “Start date error”
+-|_**fault `start_date` string**_|creator|“blocktrades”| “Start date error”
 -||receiver|“treasury”|
 -||start_date|**"2019-13-01T00:00:93"**|
 -||end_date|"2019-04-01T00:00:00"|
@@ -30,7 +33,7 @@
 ***
 4|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault start_date string format**_|creator|“blocktrades”| “Start date error”
+-|_**fault `start_date` string format**_|creator|“blocktrades”| “Start date error”
 -||receiver|“treasury”|
 -||start_date|**"2019-1T00:00:93"**|
 -||end_date|"2019-04-01T00:00:00"|
@@ -40,7 +43,7 @@
 ***
 5|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault end_date string**_|creator|“blocktrades”| “End date error”
+-|_**fault `end_date` string**_|creator|“blocktrades”| “End date error”
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
 -||end_date|**"2019-14-01T00:88:00"**|
@@ -50,7 +53,7 @@
 ***
 6|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault end_date string format**_|creator|“blocktrades”|“End date error”
+-|_**fault `end_date` string format**_|creator|“blocktrades”|“End date error”
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
 -||end_date|**"2019-1T00:88:00"**|
@@ -60,7 +63,7 @@
 ***
 7|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**start_date >= end_date**_|creator|“blocktrades”|“End date earlier than Start date”
+-|_**`start_date` >= `end_date`**_|creator|“blocktrades”|“End date earlier than Start date”
 -||receiver|“treasury”|
 -||start_date|"2019-**03**-01T00:00:00"|
 -||end_date|"2019-**02**-01T00:00:00"|
@@ -70,7 +73,7 @@
 ***
 8|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED RESPONSE
 -|--------------|----------|--------------|------------------------
--|_**fault url**_|creator|“blocktrades”| “URL error”
+-|_**fault `url`**_|creator|“blocktrades”| “URL error”
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
 -||end_date|"2019-04-01T00:00:00"|
