@@ -3,7 +3,7 @@
 
 1|TEST CASE DESCR.      |	FIELD      | VALUE               |SUGGESTED METHOD RESPONSE
 -|----------------------|----------------- |--------------------|----
--|_**non-existent `creator`**_| creator      | **“fake_creator”**	| “Creator account doesn’t exist”
+-|_**non-existent `creator`**_| `creator`      | **“fake_creator”**	| “Creator account doesn’t exist”
 -|		        |receiver         | “treasury”          |	
 -|                      |start_date       |"2019-03-01T00:00:00"|	
 -|                      |end_date         |"2019-04-01T00:00:00"|	
@@ -14,7 +14,7 @@
 2|TEST CASE DESCR.|FIELD|VALUE|SUGGESTED METHOD RESPONSE
 -|--------------|----------|--------------|------------------------
 -|_**non-existent `receiver`**_|creator|“blocktrades”| “Receiver account doesn’t exist”
--||receiver|**“fake_receiver”**|
+-||`receiver`|**“fake_receiver”**|
 -||start_date|"2019-03-01T00:00:00"|
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
@@ -25,7 +25,7 @@
 -|--------------|----------|--------------|------------------------
 -|_**fault `start_date` string**_|creator|“blocktrades”| “Start date error”
 -||receiver|“treasury”|
--||start_date|**"2019-13-01T00:00:93"**|
+-||`start_date`|**"2019-13-01T00:00:93"**|
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
@@ -35,7 +35,7 @@
 -|--------------|----------|--------------|------------------------
 -|_**fault `start_date` string format**_|creator|“blocktrades”| “Start date error”
 -||receiver|“treasury”|
--||start_date|**"2019-1T00:00:93"**|
+-||`start_date`|**"2019-1T00:00:93"**|
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
@@ -46,7 +46,7 @@
 -|_**fault `end_date` string**_|creator|“blocktrades”| “End date error”
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
--||end_date|**"2019-14-01T00:88:00"**|
+-||`end_date`|**"2019-14-01T00:88:00"**|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
 -||url|“http://url.html”|
@@ -56,7 +56,7 @@
 -|_**fault `end_date` string format**_|creator|“blocktrades”|“End date error”
 -||receiver|“treasury”|
 -||start_date|"2019-03-01T00:00:00"|
--||end_date|**"2019-1T00:88:00"**|
+-||`end_date`|**"2019-1T00:88:00"**|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
 -||url|“http://url.html”|
@@ -65,8 +65,8 @@
 -|--------------|----------|--------------|------------------------
 -|_**`start_date` >= `end_date`**_|creator|“blocktrades”|“End date earlier than Start date”
 -||receiver|“treasury”|
--||start_date|"2019-**03**-01T00:00:00"|
--||end_date|"2019-**02**-01T00:00:00"|
+-||`start_date`|"2019-**03**-01T00:00:00"|
+-||`end_date`|"2019-**02**-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
 -||url|“http://url.html”|
@@ -79,4 +79,4 @@
 -||end_date|"2019-04-01T00:00:00"|
 -||daily_pay|"1500.000 SBD"|
 -||subject|"this is subject"|
--||url|**“fake_url”**|
+-||`url`|**“fake_url”**|
